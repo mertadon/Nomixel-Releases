@@ -2,7 +2,7 @@
   "minecraft_version": "1.20.1",
   "loader": "vanilla",
   "loader_version": "",
-  "download_enabled": true,
-  "launch_enabled": true,
-  "message": ""
+  "download_enabled": false,
+  "launch_enabled": false,
+  "message": "Oczekiwanie na wersje gry"
 }
