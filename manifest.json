@@ -3,6 +3,6 @@
   "loader": "vanilla",
   "loader_version": "",
   "download_enabled": true,
-  "launch_enabled": false,
-  "message": "Przerwa Techniczna"
+  "launch_enabled": true,
+  "message": ""
 }
