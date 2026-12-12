@@ -4,5 +4,6 @@
   "loader_version": "",
   "download_enabled": true,
   "launch_enabled": true,
-  "message": ""
+  "message": "",
+  "api_url": "https://nomixel-api.cliptonharry.workers.dev"
 }
