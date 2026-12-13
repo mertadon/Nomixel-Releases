@@ -3,6 +3,6 @@
   "loader": "fabric",
   "loader_version": "",
   "download_enabled": true,
-  "launch_enabled": false,
+  "launch_enabled": true,
   "message": ""
 }
